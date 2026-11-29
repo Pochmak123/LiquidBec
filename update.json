@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/Pochmak123/LiquidBec/releases/download/v0.4.0/LiquidLauncher-Setup-0.4.0.exe",
-  "sha256": "6cddda5563598c0918d47f813e8996ac3a6fa2c2470f7eb1a91164591099036b",
+  "version": "0.4.1",
+  "url": "https://github.com/Pochmak123/LiquidBec/releases/download/v0.4.1/LiquidLauncher-Setup-0.4.1.exe",
+  "sha256": "0102a867f0d5d3d85818e1ee8b774b20a49bec955312066c390de1ce838ce4db",
   "kind": "installer",
-  "notes": "Добавлена прямая установка шейдеров и ресурспаков из CurseForge прямо из каталога (с автоматической установкой Iris/Oculus для шейдеров), выровнена иконка возврата в круглых кнопках и улучшена стабильность сборки."
+  "notes": "Исправлен внешний вид кнопок действий и кнопки возврата на светлой теме; обновления лаунчера теперь скачиваются и устанавливаются автоматически."
 }
